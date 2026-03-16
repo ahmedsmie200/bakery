@@ -1,0 +1,269 @@
+body {
+  margin: 0;
+  font-family: "Alegreya";
+}
+.home-con h1{font-size: 60px;}
+.home-con p{
+    font-size: 20px;
+}
+.navbar {
+  position: absolute;
+  top: 0;
+  width: 80%;
+  margin: 0 ;
+  padding: 20px;
+  overflow: hidden;
+}
+.logo {
+  float: left;
+}
+.nav-items {
+  float: right;
+}
+.items {
+  display: inline-block;
+  padding: 10px 15px;
+  color: white;
+}
+.home-sec {
+  background-image: url(./images/drew-coffman-1872.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 150px 20px;
+  position: relative;
+  text-align: center;
+  color: white; 
+  height: 50vh;
+}
+.home-con {
+  display: inline-block;
+  width: 600px;
+  padding: 30px;
+}
+.button{
+   padding: 90px 80px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    width: 90px;
+}
+.button-more{
+  background-color: #8e7754;
+  padding: 15px;
+  color: white;
+}
+.button-contact{
+  padding: 15px
+}
+.button-contact{
+background-color: transparent;
+color: white;
+}
+.clear {
+  clear: both;
+}
+.who-we-are {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+.main {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.who-we-are-img {
+  width: 45%;
+  float: left;
+}
+
+.who-we-are-img img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+.who-we-are-content {
+  width: 50%;
+  float: right;
+  padding-left: 5%;
+  box-sizing: border-box;
+}
+.who-we-are-content h2 {
+  font-size: 36px;
+  color: #333;
+  margin: 0 0 25px 0;
+  font-weight: normal;
+}
+.who-we-are-content p {
+  color: #666;
+  font-size: 17px;
+  margin: 0 0 25px 0;
+}
+.clear {
+  clear: both;
+}
+.Our-Location {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+.our-main {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.Our-Location-img {
+  width: 45%;
+  float:right;
+}
+
+.Our-Location-img img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+.Our-Location-content {
+  width: 50%;
+  float: left;
+  padding-left: 5%;
+  box-sizing: border-box;
+}
+.Our-Location-content h2 {
+  font-size: 36px;
+  color: #333;
+  margin: 0 0 25px 0;
+  font-weight: normal;
+}
+.Our-Location-content p {
+  color: #666;
+  font-size: 17px;
+  margin: 0 0 25px 0;
+}
+.clear {
+  clear: both;
+}
+.Our-Baking{
+    text-align: center;
+}
+.Baking{
+    width: 400px;
+    text-align: center;
+    display: inline-block  ;
+
+}
+.Baking img {
+    width: 90%;
+   
+}
+.Contact-Information {
+  padding: 80px 0;
+  background-color: #f9f9f9;
+}
+
+.main-contact {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.Contact-Information-img {
+  width: 45%;
+  float: right;
+}
+
+.Contact-Information-img img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+.Contact-Information-type {
+  width: 50%;
+  float: left;
+  padding-left: 5%;
+  box-sizing: border-box;
+}
+.Contact-Information-type h2 {
+  font-size: 36px;
+  color: #333;
+  margin: 0 0 25px 0;
+  font-weight: normal;
+}
+.Contact-Information-type p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 25px 0;
+}
+.clear {
+  clear: both;}
+
+  .fotter {
+    background-color: #403d38;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    overflow: auto; }
+
+    .footer {
+    background-color: #f5f5f5;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.About-us{
+     width: 23%;
+    float: left;
+    margin-right: 2.66%;
+    box-sizing: border-box;
+    padding: 15px;
+}
+.Why-we-are-special{
+     width: 23%;
+    float: left;
+    margin-right: 2.66%;
+    box-sizing: border-box;
+    padding: 15px;
+}
+.Opening-Hours{
+    width: 23%;
+    float: left;
+    margin-right: 2.66%;
+    box-sizing: border-box;
+    padding: 15px
+}
+    
+    .fotter h3 {
+    color: #ffffff;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+.fotter p {
+    color: #8b968a;
+    margin: 5px 0;
+    font-size: 14px;
+}
+.clearfix {
+    clear: both; 
+}
+.final{
+    background-color: #353330;
+    text-align: center;
+
+}
+.final p{
+   color: #969696;
+   font-size: small;
+}
